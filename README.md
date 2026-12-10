@@ -55,3 +55,18 @@ cd backend && python -m pytest -q tests
 - Keyword retrieval can miss paraphrases ("fees" vs "tuition"). Add aliases in `app/retrieval.py` (`ALIASES`).
 - Pages rendered purely by JavaScript (some notices / merit lists) may not crawl; the data can also go stale.
 - Always verify fees, dates and cut-offs with the institute.
+
+## Project documentation
+| Document | What it holds |
+|---|---|
+| [docs/WRITEUP.md](docs/WRITEUP.md) | The problem, the approach, what failed, and how it was measured |
+| [docs/TEST_RESULTS.md](docs/TEST_RESULTS.md) | 25 fresh questions with the agent's right and wrong answers recorded |
+| [docs/RESPONSIBLE_USE.md](docs/RESPONSIBLE_USE.md) | No personal data in prompts, sources cited, human approval before publishing |
+| [docs/PUBLISH_CHECKLIST.md](docs/PUBLISH_CHECKLIST.md) | Sign-off checklist to complete before sharing publicly |
+| [docs/VIDEO_SCRIPT.md](docs/VIDEO_SCRIPT.md) | Script and shot list for the two-minute screen recording |
+
+**Screen recording (2 min):** _paste your YouTube/Drive link here_
+
+> Unofficial student project, not affiliated with K J Somaiya Institute of Technology. Measured accuracy on a small fresh test set was 17/25 (68%); see the test results before relying on any answer.
+
+Re-run the fresh test any time: `cd backend && python scripts/run_heldout.py`
