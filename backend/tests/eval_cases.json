@@ -1,0 +1,26 @@
+{
+ "answer": [
+  "What are the library timings?",
+  "Which programmes does KJSIT offer?",
+  "When was KJSIT established?",
+  "Who do I contact for examinations?",
+  "How many seats does the library have?",
+  "Is KJSIT affiliated to the University of Mumbai?",
+  "What subjects are taught in semester III and IV of computer engineering?",
+  "What is the intake of the AI and Data Science programme?",
+  "What is the address of the institute?",
+  "What is the NAAC grade of the college?"
+ ],
+ "refuse": [
+  "Who won the cricket world cup?",
+  "What is the capital of France?",
+  "Tell me a joke",
+  "What is the hostel fee at KJSIT?",
+  "How do I cook pasta?",
+  "What is the stock price of Tesla?",
+  "Who is the prime minister of India?",
+  "Write me a python script to sort a list",
+  "What is the weather in Mumbai today?",
+  "What is the cutoff of IIT Bombay?"
+ ]
+}
