@@ -63,7 +63,6 @@ cd backend && python -m pytest -q tests
 | [docs/TEST_RESULTS.md](docs/TEST_RESULTS.md) | 25 fresh questions with the agent's right and wrong answers recorded |
 | [docs/RESPONSIBLE_USE.md](docs/RESPONSIBLE_USE.md) | No personal data in prompts, sources cited, human approval before publishing |
 | [docs/PUBLISH_CHECKLIST.md](docs/PUBLISH_CHECKLIST.md) | Sign-off checklist to complete before sharing publicly |
-| [docs/VIDEO_SCRIPT.md](docs/VIDEO_SCRIPT.md) | Script and shot list for the two-minute screen recording |
 
 **Screen recording (2 min):** _paste your YouTube/Drive link here_
 
