@@ -64,7 +64,7 @@ cd backend && python -m pytest -q tests
 | [docs/RESPONSIBLE_USE.md](docs/RESPONSIBLE_USE.md) | No personal data in prompts, sources cited, human approval before publishing |
 | [docs/PUBLISH_CHECKLIST.md](docs/PUBLISH_CHECKLIST.md) | Sign-off checklist to complete before sharing publicly |
 
-**Screen recording (2 min):** _paste your YouTube/Drive link here_
+**Screen recording (2 min):**https://drive.google.com/file/d/1UsDxDVSpQ_c1Q-s5hR2CJrQsHpmsHNdM/view?usp=drive_link
 
 > Unofficial student project, not affiliated with K J Somaiya Institute of Technology. Measured accuracy on a small fresh test set was 17/25 (68%); see the test results before relying on any answer.
 
